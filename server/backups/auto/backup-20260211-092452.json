@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-11T09:24:52.749295+00:00",
+  "stocks": {
+    "AxisFin Trust": {
+      "name": "AxisFin Trust",
+      "price": 1751.0,
+      "priceHistory": [
+        1700.0,
+        1751.0
+      ],
+      "industry": "Banking"
+    }
+  },
+  "teams": {
+    "KUNAL": {
+      "name": "KUNAL",
+      "cash": 300000.0,
+      "portfolio": {},
+      "shortPositions": {},
+      "totalValue": 300000.0,
+      "password": "1234"
+    }
+  },
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

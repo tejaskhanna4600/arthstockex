@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-03T20:35:14.370081+00:00",
+  "stocks": {
+    "TV": {
+      "name": "TV",
+      "price": 575.0,
+      "priceHistory": [
+        575.0
+      ],
+      "industry": ""
+    },
+    "JIO": {
+      "name": "JIO",
+      "price": 150.0,
+      "priceHistory": [
+        150.0
+      ],
+      "industry": ""
+    },
+    "honda": {
+      "name": "honda",
+      "price": 250.0,
+      "priceHistory": [
+        250.0
+      ],
+      "industry": ""
+    },
+    "TOYOTA": {
+      "name": "TOYOTA",
+      "price": 450.0,
+      "priceHistory": [
+        450.0
+      ],
+      "industry": ""
+    },
+    "TATA": {
+      "name": "TATA",
+      "price": 547.0,
+      "priceHistory": [
+        547.0
+      ],
+      "industry": ""
+    },
+    "maruti": {
+      "name": "maruti",
+      "price": 650.0,
+      "priceHistory": [
+        650.0
+      ],
+      "industry": ""
+    },
+    "kia": {
+      "name": "kia",
+      "price": 780.0,
+      "priceHistory": [
+        780.0
+      ],
+      "industry": ""
+    },
+    "ENFIELD": {
+      "name": "ENFIELD",
+      "price": 543.0,
+      "priceHistory": [
+        543.0
+      ],
+      "industry": ""
+    },
+    "TIUMPH": {
+      "name": "TIUMPH",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    }
+  },
+  "teams": {
+    "KUNAL": {
+      "name": "KUNAL",
+      "cash": 5500.0,
+      "portfolio": {
+        "TOYOTA": 10
+      },
+      "totalValue": 10000.0,
+      "password": "hizru"
+    },
+    "mahhi": {
+      "name": "mahhi",
+      "cash": 10000.0,
+      "portfolio": {},
+      "totalValue": 10000.0,
+      "password": "ghutna"
+    },
+    "sujal": {
+      "name": "sujal",
+      "cash": 10000.0,
+      "portfolio": {},
+      "totalValue": 10000.0,
+      "password": "mps"
+    },
+    "piyush": {
+      "name": "piyush",
+      "cash": 10000.0,
+      "portfolio": {},
+      "totalValue": 10000.0,
+      "password": "pappi"
+    }
+  },
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 1,
+    "isOpen": true,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

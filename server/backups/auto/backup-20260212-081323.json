@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-12T08:13:23.359635+00:00",
+  "stocks": {
+    "Ashok Revv Wheels": {
+      "name": "Ashok Revv Wheels",
+      "price": 202,
+      "priceHistory": [
+        202
+      ],
+      "industry": "Automobile"
+    },
+    "AxisFin Trust": {
+      "name": "AxisFin Trust",
+      "price": 1317,
+      "priceHistory": [
+        1317
+      ],
+      "industry": "Banking"
+    },
+    "Bharti Connect": {
+      "name": "Bharti Connect",
+      "price": 1968,
+      "priceHistory": [
+        1968
+      ],
+      "industry": "Telecommunication"
+    },
+    "HindAero Dynamics": {
+      "name": "HindAero Dynamics",
+      "price": 4624,
+      "priceHistory": [
+        4624
+      ],
+      "industry": "Aerospace"
+    },
+    "ICICInvest Bank": {
+      "name": "ICICInvest Bank",
+      "price": 1347,
+      "priceHistory": [
+        1347
+      ],
+      "industry": "Banking"
+    },
+    "IndoOil &  Gas": {
+      "name": "IndoOil &  Gas",
+      "price": 253,
+      "priceHistory": [
+        253
+      ],
+      "industry": "Energy"
+    },
+    "InfosynQ": {
+      "name": "InfosynQ",
+      "price": 1182,
+      "priceHistory": [
+        1182
+      ],
+      "industry": "IT"
+    },
+    "PowerGrid Systems": {
+      "name": "PowerGrid Systems",
+      "price": 256,
+      "priceHistory": [
+        256
+      ],
+      "industry": "Energy"
+    },
+    "ReliMart Retail": {
+      "name": "ReliMart Retail",
+      "price": 1395,
+      "priceHistory": [
+        1395
+      ],
+      "industry": "Retail"
+    },
+    "TVSRide Autos": {
+      "name": "TVSRide Autos",
+      "price": 362,
+      "priceHistory": [
+        362
+      ],
+      "industry": "Automobile"
+    },
+    "TechMinds Solutions": {
+      "name": "TechMinds Solutions",
+      "price": 3123,
+      "priceHistory": [
+        3123
+      ],
+      "industry": "IT"
+    },
+    "Veda Silver": {
+      "name": "Veda Silver",
+      "price": 698,
+      "priceHistory": [
+        698
+      ],
+      "industry": "Mining"
+    }
+  },
+  "teams": {},
+  "news": {
+    "1": {
+      "headline": "ROUND 1 \u2013 Interest Rates & Forward Guidance",
+      "description": "1.AxisFin Trust Signals Slower Margin Recovery\n2.ICICInvest Bank Shares Slip After Earnings Miss\n3.TechMinds Announces Workforce Rationalisation\n4.InfosynQ Secures Multi-Year Global Contract\n5.ReliMart Expands into Tier-2 and Tier-3 Markets\n6.Minor Execution Delays Reported in Transmission Projects",
+      "isFlashed": false
+    },
+    "2": {
+      "headline": "ROUND 2 \u2013 Telecom Strength, Auto Pressure & Commodity Support",
+      "description": "1.Bharti Connect Reports Strong ARPU Growth After Tariff Revision\n2.TVSRide Autos Warns of Margin Pressure from Rising Input Costs\n3.Improving Freight Activity Lifts Commercial Vehicle Outlook\n4.Elevated Crude Prices Support Outlook for IndoOil & Gas\n5.Rising Industrial Demand Pushes Silver Prices Higher\n6.AxisFin Trust Signals Competitive Pressure on Lending Margins",
+      "isFlashed": false
+    },
+    "3": {
+      "headline": "ROUND 3 \u2013 Defence Strength, Banking Caution & IT Crosscurrents",
+      "description": "1.HindAero Dynamics Secures Major Defence Export Contract\n2.ICICInvest Bank Raises Provisions, Signals Cautious Approach\n3.InfosynQ Bags Strategic Multi-Year Digital Transformation Deal\n4.Rumour: TechMinds May Temporarily Slow Hiring in Select Units\n5.PowerGrid Wins Additional Transmission Project Contracts\n6.Rising Logistics Costs Begin to Pressure Retail Margins",
+      "isFlashed": false
+    },
+    "4": {
+      "headline": "ROUND 4 \u2013 Rate Signals, Consumption Boost & Sector Rotation",
+      "description": "1.Stable Rate Outlook Supports Lending Sentiment\n2.ICICInvest Reports Strong Retail Loan Growth\n3.Festive Demand Drives Strong Quarterly Sales\n4.Industry Data Shows Steady Subscriber Additions\n5.Large Fleet Order Secured from Logistics Company\n6.Global Dollar Weakness Lifts Precious Metals",
+      "isFlashed": false
+    },
+    "5": {
+      "headline": "ROUND 5 \u2013 Volatility Phase, IT Caution & Defence Momentum",
+      "description": "1.Global Tech Spending Outlook Revised Slightly Lower\n2.TechMinds Announces Strong Deal Pipeline for Next Quarter\n3.Government Increases Defence Capital Allocation\n4.PowerGrid Completes Major Transmission Corridor Project\n5.Production Output Slightly Below Estimates\n6.EV Incentive Policy Discussions Gain Momentum",
+      "isFlashed": false
+    },
+    "6": {
+      "headline": "ROUND 6 \u2013 Inflation Cues, Energy Moves & Capital Flow Shifts",
+      "description": "1.Net Interest Margins Improve Sequentially\n2.FIIs Increase Exposure to Private Banks\n3.Margin Guidance Maintained Despite Global Uncertainty\n4.Inflation Data Shows Cooling Food Prices\n5.Global Crude Prices Rise on Supply Concerns\n6.VedaSilver Reports Improved Realizations This Quarter",
+      "isFlashed": false
+    }
+  },
+  "newsIdCounter": 6,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

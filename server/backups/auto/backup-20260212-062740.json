@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-12T06:27:40.955247+00:00",
+  "stocks": {
+    "Ashok Revv Wheels": {
+      "name": "Ashok Revv Wheels",
+      "price": 212.10000000000002,
+      "priceHistory": [
+        202,
+        212.10000000000002
+      ],
+      "industry": "Automobile"
+    },
+    "AxisFin Trust": {
+      "name": "AxisFin Trust",
+      "price": 1317,
+      "priceHistory": [
+        1317
+      ],
+      "industry": "Banking"
+    },
+    "Bharti Connect": {
+      "name": "Bharti Connect",
+      "price": 1968,
+      "priceHistory": [
+        1968
+      ],
+      "industry": "Telecommunication"
+    },
+    "HindAero Dynamics": {
+      "name": "HindAero Dynamics",
+      "price": 4624,
+      "priceHistory": [
+        4624
+      ],
+      "industry": "Aerospace"
+    },
+    "ICICInvest Bank": {
+      "name": "ICICInvest Bank",
+      "price": 1347,
+      "priceHistory": [
+        1347
+      ],
+      "industry": "Banking"
+    },
+    "IndoOil &  Gas": {
+      "name": "IndoOil &  Gas",
+      "price": 253,
+      "priceHistory": [
+        253
+      ],
+      "industry": "Energy"
+    },
+    "InfosynQ": {
+      "name": "InfosynQ",
+      "price": 1182,
+      "priceHistory": [
+        1182
+      ],
+      "industry": "IT"
+    },
+    "PowerGrid Systems": {
+      "name": "PowerGrid Systems",
+      "price": 256,
+      "priceHistory": [
+        256
+      ],
+      "industry": "Energy"
+    },
+    "ReliMart Retail": {
+      "name": "ReliMart Retail",
+      "price": 1395,
+      "priceHistory": [
+        1395
+      ],
+      "industry": "Retail"
+    },
+    "TVSRide Autos": {
+      "name": "TVSRide Autos",
+      "price": 362,
+      "priceHistory": [
+        362
+      ],
+      "industry": "Automobile"
+    },
+    "TechMinds Solutions": {
+      "name": "TechMinds Solutions",
+      "price": 3123,
+      "priceHistory": [
+        3123
+      ],
+      "industry": "IT"
+    },
+    "Veda Silver": {
+      "name": "Veda Silver",
+      "price": 698,
+      "priceHistory": [
+        698
+      ],
+      "industry": "Mining"
+    }
+  },
+  "teams": {
+    "NALIN": {
+      "name": "NALIN",
+      "cash": 294624.0,
+      "portfolio": {
+        "PowerGrid Systems": 21
+      },
+      "shortPositions": {},
+      "totalValue": 300000.0,
+      "password": "1234"
+    }
+  },
+  "news": {
+    "1": {
+      "headline": "ROUND 1 \u2013 Interest Rates & Forward Guidance",
+      "description": "AxisFin Trust Signals Slower Margin Recovery\n\n\n\n  ICICInvest Bank Shares Slip After Earnings Miss\n\n\n\n TechMinds Announces Workforce Rationalisation\n\n\n\n InfosynQ Secures Multi-Year Global Contract\n\n\n\n ReliMart Expands into Tier-2 and Tier-3 Markets\n\n\n\n Minor Execution Delays Reported in Transmission Projects",
+      "isFlashed": true
+    },
+    "2": {
+      "headline": "ROUND 1 \u2013 Interest Rates & Forward Guidance",
+      "description": "Major Private Bank Signals Slower Margin Recovery\nICICInvest Bank Shares Slip After Profit Miss\nTechMinds Announces Workforce Restructuring\nInfosynQ Secures Large International Digital Deal\nReliMart Expands Presence in Smaller Cities\nExecution Delays Reported in Transmission Projects",
+      "isFlashed": true
+    }
+  },
+  "newsIdCounter": 2,
+  "marketState": {
+    "roundNumber": 1,
+    "isOpen": true,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

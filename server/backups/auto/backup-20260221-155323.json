@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-21T15:53:23.922148+00:00",
+  "stocks": {
+    "Ashok Revv Wheels": {
+      "name": "Ashok Revv Wheels",
+      "price": 202,
+      "priceHistory": [
+        202
+      ],
+      "industry": "Automobile"
+    },
+    "AxisFin Trust": {
+      "name": "AxisFin Trust",
+      "price": 1317,
+      "priceHistory": [
+        1317
+      ],
+      "industry": "Banking"
+    },
+    "Bharti Connect": {
+      "name": "Bharti Connect",
+      "price": 1968,
+      "priceHistory": [
+        1968
+      ],
+      "industry": "Telecommunication"
+    },
+    "HindAero Dynamics": {
+      "name": "HindAero Dynamics",
+      "price": 4624,
+      "priceHistory": [
+        4624
+      ],
+      "industry": "Aerospace"
+    },
+    "ICICInvest Bank": {
+      "name": "ICICInvest Bank",
+      "price": 1347,
+      "priceHistory": [
+        1347
+      ],
+      "industry": "Banking"
+    },
+    "IndoOil &  Gas": {
+      "name": "IndoOil &  Gas",
+      "price": 253,
+      "priceHistory": [
+        253
+      ],
+      "industry": "Energy"
+    },
+    "InfosynQ": {
+      "name": "InfosynQ",
+      "price": 1182,
+      "priceHistory": [
+        1182
+      ],
+      "industry": "IT"
+    },
+    "PowerGrid Systems": {
+      "name": "PowerGrid Systems",
+      "price": 256,
+      "priceHistory": [
+        256
+      ],
+      "industry": "Energy"
+    },
+    "ReliMart Retail": {
+      "name": "ReliMart Retail",
+      "price": 1395,
+      "priceHistory": [
+        1395
+      ],
+      "industry": "Retail"
+    },
+    "TVSRide Autos": {
+      "name": "TVSRide Autos",
+      "price": 362,
+      "priceHistory": [
+        362
+      ],
+      "industry": "Automobile"
+    },
+    "TechMinds Solutions": {
+      "name": "TechMinds Solutions",
+      "price": 3123,
+      "priceHistory": [
+        3123
+      ],
+      "industry": "IT"
+    },
+    "Veda Silver": {
+      "name": "Veda Silver",
+      "price": 698,
+      "priceHistory": [
+        698
+      ],
+      "industry": "Mining"
+    }
+  },
+  "teams": {
+    "tejas": {
+      "name": "tejas",
+      "cash": 263704.0,
+      "portfolio": {
+        "Veda Silver": 52
+      },
+      "shortPositions": {},
+      "totalValue": 300000.0,
+      "password": "1234"
+    }
+  },
+  "news": {
+    "1": {
+      "headline": "ROUND 1 \u2014 Opening Bell \u2014 Mixed Signals Across the Board",
+      "description": "1. AxisFin Trust \u2014 Margin Recovery Pushed Further Down the Road\n2. TVSRide Autos \u2014 Input Costs Are Rising and Passing Them On Won't Be Easy\n3. InfosynQ Ltd. \u2014 Another Major International Deal Closed \u2014 The Pipeline Is Delivering\n4. Bharti Connect \u2014 National Data Consumption Keeps Rising \u2014 Telecom Tailwinds Building\n5. IndoOil & Gas \u2014 Planned Maintenance Causes Temporary Production Dip\n6. VedaSilver \u2014 Reports Its Strongest Realisations in Recent Memory",
+      "isFlashed": true
+    },
+    "2": {
+      "headline": "ROUND 2 \u2014 Deals, Delays & Dollar Moves",
+      "description": "1. Bharti Connect \u2014 ARPU Climbing, Subscribers Staying \u2014 Monetisation Engine Working\n2. InfosynQ Ltd. \u2014 Multi\u2011Year Contract Locked In \u2014 Revenue Visibility Improvs\n3. ReliMart Retail \u2014 Festive Season Sales Surge\n4. ICICInvest Bank \u2014 Deposit Competition Increasing Funding Costs\n5. IndoOil & Gas \u2014 Global Oil Supply Tightens, Crude Prices Rise\n6. VedaSilver \u2014 Solar & Electronics Demand Drives Silver Rally",
+      "isFlashed": false
+    },
+    "3": {
+      "headline": "ROUND 3 \u2014 Macro Crosswinds Hit Every Sector",
+      "description": "1. ICICInvest Bank \u2014 Earnings Miss Signals Caution\n2. HindAero Dynamics \u2014 Major Defence Manufacturing Contract Confirmed\n3. TechMinds Solutions \u2014 Deal Pipeline Expanding\n4. VedaSilver \u2014 Dollar Weakness Pushes Silver Higher\n5. PowerGrid Systems \u2014 Renewable Expansion Drives Transmission Demand\n6. IndoOil & Gas \u2014 Supply Discipline Strengthens Crude Outlook",
+      "isFlashed": false
+    },
+    "4": {
+      "headline": "ROUND 4 \u2014 Rumours, Rates & Real Numbers",
+      "description": "1. TechMinds Solutions \u2014 Global IT Budget Freeze Rumours Surface\n2. AxisFin Trust \u2014 Retail Lending Expansion Rumours\n3. AxisFin Trust \u2014 Stable Rate Signals Improve Banking Sentiment\n4. ICICInvest Bank \u2014 Foreign Investors Increase Private Bank Exposure\n5. TechMinds Solutions \u2014 Hiring Slowdown Rumours\n6. HindAero Dynamics \u2014 Defence Budget Expansion Signals Sector Boost",
+      "isFlashed": false
+    },
+    "5": {
+      "headline": "ROUND 5 \u2014 Pipeline Power & Cost Pressure",
+      "description": "1. PowerGrid Systems \u2014 Transmission Order Pipeline Strengthens\n2. ICICInvest Bank \u2014 Retail Lending Growth Accelerates\n3. InfosynQ Ltd. \u2014 Global IT Spending Outlook Weakens\n4. TechMinds Solutions \u2014 Corporate Technology Spending Improves\n5. TVSRide Autos \u2014 Input Costs Surge, Margins Under Pressure\n6. ReliMart Retail \u2014 Inflation Eases Supporting Consumer Spending",
+      "isFlashed": false
+    },
+    "6": {
+      "headline": "ROUND 6 \u2014 Orders, Output & Opportunity",
+      "description": "1. Ashok Revv Wheels \u2014 Confirmed Fleet Order Secured\n2. PowerGrid Systems \u2014 Corridor Commissioned Ahead of Schedule\n3. AxisFin Trust \u2014 Lending Margins Expand\n4. Ashok Revv Wheels \u2014 Infrastructure Spending Supports CV Demand\n5. IndoOil & Gas \u2014 Production Declines Continue\n6. Ashok Revv Wheels \u2014 Freight Recovery Signals Demand Growth",
+      "isFlashed": false
+    },
+    "7": {
+      "headline": "ROUND 7 \u2014 Bulls Find Their Footing \u2014 Bears Watching",
+      "description": "1. TVSRide Autos \u2014 Launch Delay Rumours Linked to Supply Chain\n2. InfosynQ Ltd. \u2014 Margin Guidance Reaffirmed\n3. Bharti Connect \u2014 ARPU Improvement Continues\n4. HindAero Dynamics \u2014 Second Defence Contract Secured\n5. AxisFin Trust \u2014 Rate Direction Uncertainty Returns\n6. ReliMart Retail \u2014 Logistics Costs Pressure Margins",
+      "isFlashed": false
+    },
+    "8": {
+      "headline": "ROUND 8 \u2014 Final Round \u2014 Who Saw It Coming?",
+      "description": "1. VedaSilver \u2014 International Supply Deal Rumours\n2. ICICInvest Bank \u2014 Higher Provisioning Impacts Profit\n3. InfosynQ Ltd. \u2014 Global Tech Demand Weakens\n4. PowerGrid Systems \u2014 Infrastructure Execution Delayers Surface\n5. ReliMart Retail \u2014 Tier\u20112 Consumption Growth Strengthens\n6. VedaSilver \u2014 Dollar Strength Triggers Silver Correction",
+      "isFlashed": false
+    }
+  },
+  "newsIdCounter": 8,
+  "marketState": {
+    "roundNumber": 1,
+    "isOpen": true,
+    "breakMode": false,
+    "roundDurationMinutes": 7,
+    "roundEndAt": 1771689452.655365
+  },
+  "lastChaosCard": null
+}

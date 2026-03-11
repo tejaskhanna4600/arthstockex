@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-11T09:29:52.769001+00:00",
+  "stocks": {
+    "JIO": {
+      "name": "JIO",
+      "price": 575,
+      "priceHistory": [
+        575
+      ],
+      "industry": "TELECOM"
+    }
+  },
+  "teams": {},
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

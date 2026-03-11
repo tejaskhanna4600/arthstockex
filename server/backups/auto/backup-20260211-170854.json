@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-11T17:08:54.072021+00:00",
+  "stocks": {
+    "Ashok Revv Wheels": {
+      "name": "Ashok Revv Wheels",
+      "price": 202,
+      "priceHistory": [
+        202
+      ],
+      "industry": "Automobile"
+    },
+    "AxisFin Trust": {
+      "name": "AxisFin Trust",
+      "price": 1317,
+      "priceHistory": [
+        1317
+      ],
+      "industry": "Banking"
+    },
+    "Bharti Connect": {
+      "name": "Bharti Connect",
+      "price": 1968,
+      "priceHistory": [
+        1968
+      ],
+      "industry": "Telecommunication"
+    },
+    "HindAero Dynamics": {
+      "name": "HindAero Dynamics",
+      "price": 4624,
+      "priceHistory": [
+        4624
+      ],
+      "industry": "Aerospace"
+    },
+    "ICICInvest Bank": {
+      "name": "ICICInvest Bank",
+      "price": 1347,
+      "priceHistory": [
+        1347
+      ],
+      "industry": "Banking"
+    },
+    "IndoOil &  Gas": {
+      "name": "IndoOil &  Gas",
+      "price": 253,
+      "priceHistory": [
+        253
+      ],
+      "industry": "Energy"
+    },
+    "PowerGrid Systems": {
+      "name": "PowerGrid Systems",
+      "price": 256,
+      "priceHistory": [
+        256
+      ],
+      "industry": "Energy"
+    },
+    "ReliMart Retail": {
+      "name": "ReliMart Retail",
+      "price": 1395,
+      "priceHistory": [
+        1395
+      ],
+      "industry": "Retail"
+    },
+    "TVSRide Autos": {
+      "name": "TVSRide Autos",
+      "price": 362,
+      "priceHistory": [
+        362
+      ],
+      "industry": "Automobile"
+    },
+    "Veda Silver": {
+      "name": "Veda Silver",
+      "price": 698,
+      "priceHistory": [
+        698
+      ],
+      "industry": "Mining"
+    },
+    "TechMinds Solutions": {
+      "name": "TechMinds Solutions",
+      "price": 3123,
+      "priceHistory": [
+        3123
+      ],
+      "industry": "IT"
+    },
+    "InfosynQ": {
+      "name": "InfosynQ",
+      "price": 1182,
+      "priceHistory": [
+        1182
+      ],
+      "industry": "IT"
+    }
+  },
+  "teams": {},
+  "news": {
+    "1": {
+      "headline": "ROUND 1 \u2013 Interest Rates & Forward Guidance.",
+      "description": "1. Major Private Bank Signals Slower Margin Recovery\n2. ICICInvest Bank Shares Slip After Profit Miss\n3. TechMinds Announces Workforce Restructuring\n4. InfosynQ Secures Large International Digital Deal\n5. ReliMart Expands Presence in Smaller Cities\n6.  Execution Delays Reported in Transmission Projects",
+      "isFlashed": true
+    }
+  },
+  "newsIdCounter": 1,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

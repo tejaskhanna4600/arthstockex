@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-11T09:41:46.511455+00:00",
+  "stocks": {
+    "AxisFin Trust": {
+      "name": "AxisFin Trust",
+      "price": 1317.0,
+      "priceHistory": [
+        1317.0
+      ],
+      "industry": "Banking"
+    },
+    "ICICInvest Bank": {
+      "name": "ICICInvest Bank",
+      "price": 1347.0,
+      "priceHistory": [
+        1347.0
+      ],
+      "industry": "Banking"
+    },
+    "TechMinds Colutions": {
+      "name": "TechMinds Colutions",
+      "price": 3123.0,
+      "priceHistory": [
+        3123.0
+      ],
+      "industry": "IT"
+    },
+    "InfosynQ": {
+      "name": "InfosynQ",
+      "price": 1182.0,
+      "priceHistory": [
+        1182.0
+      ],
+      "industry": "IT"
+    },
+    "ReliMart Retail": {
+      "name": "ReliMart Retail",
+      "price": 1395.0,
+      "priceHistory": [
+        1395.0
+      ],
+      "industry": "Retail"
+    },
+    "Bharti Connect": {
+      "name": "Bharti Connect",
+      "price": 1968.0,
+      "priceHistory": [
+        1968.0
+      ],
+      "industry": "Telecommunication"
+    },
+    "TVSRide Autos": {
+      "name": "TVSRide Autos",
+      "price": 362.0,
+      "priceHistory": [
+        362.0
+      ],
+      "industry": "Automobile"
+    },
+    "Ashok Revv Wheels": {
+      "name": "Ashok Revv Wheels",
+      "price": 202.0,
+      "priceHistory": [
+        202.0
+      ],
+      "industry": "Automobile"
+    },
+    "IndoOil &  Gas": {
+      "name": "IndoOil &  Gas",
+      "price": 253.0,
+      "priceHistory": [
+        253.0
+      ],
+      "industry": "Energy"
+    },
+    "PowerGrid Systems": {
+      "name": "PowerGrid Systems",
+      "price": 256.0,
+      "priceHistory": [
+        256.0
+      ],
+      "industry": "Energy"
+    },
+    "HindAero Dynamics": {
+      "name": "HindAero Dynamics",
+      "price": 4624.0,
+      "priceHistory": [
+        4624.0
+      ],
+      "industry": "Aerospace"
+    },
+    "Veda Silver": {
+      "name": "Veda Silver",
+      "price": 698.0,
+      "priceHistory": [
+        698.0
+      ],
+      "industry": "Mining"
+    }
+  },
+  "teams": {},
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

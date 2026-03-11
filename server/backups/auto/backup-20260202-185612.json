@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-02T18:56:12.939772+00:00",
+  "stocks": {
+    "TV": {
+      "name": "TV",
+      "price": 3449.9999999999995,
+      "priceHistory": [
+        3000.0,
+        3449.9999999999995
+      ],
+      "industry": ""
+    },
+    "JIO": {
+      "name": "JIO",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "TATA": {
+      "name": "TATA",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "honda": {
+      "name": "honda",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "XYZ": {
+      "name": "XYZ",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "ABC": {
+      "name": "ABC",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "maruti": {
+      "name": "maruti",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "hyundai": {
+      "name": "hyundai",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "AAAA": {
+      "name": "AAAA",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "BBBB": {
+      "name": "BBBB",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "CCCC": {
+      "name": "CCCC",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "DDDD": {
+      "name": "DDDD",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    }
+  },
+  "teams": {},
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false
+  },
+  "lastChaosCard": null
+}

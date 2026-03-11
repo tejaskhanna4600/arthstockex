@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-11T18:13:52.237499+00:00",
+  "stocks": {},
+  "teams": {},
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}

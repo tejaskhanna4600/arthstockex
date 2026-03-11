@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "createdAt": "2026-03-10T16:27:39.577828+00:00",
+  "stocks": {
+    "Astrix Revv Wheels": {
+      "name": "Astrix Revv Wheels",
+      "price": 202,
+      "priceHistory": [
+        202
+      ],
+      "industry": "Automobile"
+    },
+    "Bhavya Connect": {
+      "name": "Bhavya Connect",
+      "price": 2108.1216,
+      "priceHistory": [
+        1968,
+        2027.04,
+        2108.1216
+      ],
+      "industry": "Telecommunication"
+    },
+    "HelixAero Dynamics": {
+      "name": "HelixAero Dynamics",
+      "price": 5146.512000000001,
+      "priceHistory": [
+        4624,
+        4901.4400000000005,
+        5146.512000000001
+      ],
+      "industry": "Aerospace"
+    },
+    "IndraOil &  Gas": {
+      "name": "IndraOil &  Gas",
+      "price": 267.98772,
+      "priceHistory": [
+        253,
+        245.41,
+        257.6805,
+        267.98772
+      ],
+      "industry": "Energy"
+    },
+    "InforynQ": {
+      "name": "InforynQ",
+      "price": 1290.7440000000001,
+      "priceHistory": [
+        1182,
+        1241.1000000000001,
+        1290.7440000000001
+      ],
+      "industry": "IT"
+    },
+    "PrimeGrid Systems": {
+      "name": "PrimeGrid Systems",
+      "price": 263.68,
+      "priceHistory": [
+        256,
+        263.68
+      ],
+      "industry": "Energy"
+    },
+    "RegalMart Retail": {
+      "name": "RegalMart Retail",
+      "price": 1464.75,
+      "priceHistory": [
+        1395,
+        1464.75
+      ],
+      "industry": "Retail"
+    },
+    "TRXRide Autos": {
+      "name": "TRXRide Autos",
+      "price": 351.14,
+      "priceHistory": [
+        362,
+        351.14
+      ],
+      "industry": "Automobile"
+    },
+    "TechLynx Solutions": {
+      "name": "TechLynx Solutions",
+      "price": 3085.524,
+      "priceHistory": [
+        3123,
+        3247.92,
+        3085.524
+      ],
+      "industry": "IT"
+    },
+    "VertexInvest Bank": {
+      "name": "VertexInvest Bank",
+      "price": 1318.8719459999998,
+      "priceHistory": [
+        1347,
+        1320.06,
+        1280.4581999999998,
+        1318.8719459999998
+      ],
+      "industry": "Banking"
+    },
+    "Vortex Silver": {
+      "name": "Vortex Silver",
+      "price": 800.254208,
+      "priceHistory": [
+        698,
+        739.88,
+        769.4752,
+        800.254208
+      ],
+      "industry": "Mining"
+    },
+    "ZodiacFin Trust": {
+      "name": "ZodiacFin Trust",
+      "price": 1276.9632,
+      "priceHistory": [
+        1317,
+        1264.32,
+        1276.9632
+      ],
+      "industry": "Banking"
+    }
+  },
+  "teams": {
+    "aashima": {
+      "name": "aashima",
+      "cash": 300000.0,
+      "portfolio": {},
+      "shortPositions": {},
+      "totalValue": 300000.0,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 300000.0,
+      "roundPnL": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "longCostBasis": {}
+    },
+    "chirag": {
+      "name": "chirag",
+      "cash": 31.973719999960394,
+      "portfolio": {
+        "IndraOil &  Gas": 20,
+        "HelixAero Dynamics": 75,
+        "PrimeGrid Systems": 5,
+        "VertexInvest Bank": 29
+      },
+      "shortPositions": {
+        "ZodiacFin Trust": 45
+      },
+      "totalValue": 373482.47055400006,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 373482.47055400006,
+      "roundPnL": {
+        "1": 12603.599999999977,
+        "2": 21739.02000000002,
+        "3": 20214.39592000004,
+        "4": 18925.454634000023
+      },
+      "longCostBasis": {
+        "IndraOil &  Gas": 245.41,
+        "HelixAero Dynamics": 4716.48,
+        "PrimeGrid Systems": 256,
+        "VertexInvest Bank": 1280.4582
+      }
+    },
+    "sakshi": {
+      "name": "sakshi",
+      "cash": 316883.49542400014,
+      "portfolio": {},
+      "shortPositions": {},
+      "totalValue": 316883.49542400014,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 316883.49542400014,
+      "roundPnL": {
+        "1": 3055.920000000042,
+        "2": 9118.387199999997,
+        "3": 4709.188223999925,
+        "4": 1.7462298274040222e-10
+      },
+      "longCostBasis": {}
+    },
+    "agastya": {
+      "name": "agastya",
+      "cash": 2517.6910000001517,
+      "portfolio": {
+        "InforynQ": 50,
+        "Vortex Silver": 150,
+        "RegalMart Retail": 50,
+        "HelixAero Dynamics": 45,
+        "VertexInvest Bank": 475,
+        "ZodiacFin Trust": 200
+      },
+      "shortPositions": {
+        "TechLynx Solutions": 300
+      },
+      "totalValue": 448123.17655,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 448123.17655,
+      "roundPnL": {
+        "1": 21539.880000000005,
+        "2": 25473.939999999944,
+        "3": 20587.147200000123,
+        "4": 80522.2093499999
+      },
+      "longCostBasis": {
+        "InforynQ": 1182,
+        "Vortex Silver": 711.96,
+        "RegalMart Retail": 1395.0,
+        "HelixAero Dynamics": 4624.0,
+        "VertexInvest Bank": 1280.4581999999996,
+        "ZodiacFin Trust": 1264.32
+      }
+    },
+    "shrijay": {
+      "name": "shrijay",
+      "cash": 38026.49034399999,
+      "portfolio": {
+        "Vortex Silver": 110,
+        "InforynQ": 40,
+        "IndraOil &  Gas": 10,
+        "Bhavya Connect": 10,
+        "HelixAero Dynamics": 36,
+        "PrimeGrid Systems": 10,
+        "ZodiacFin Trust": 5
+      },
+      "shortPositions": {
+        "VertexInvest Bank": 48
+      },
+      "totalValue": 332435.50101600005,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 332435.50101600005,
+      "roundPnL": {
+        "1": 4621.080000000016,
+        "2": 10115.13850000006,
+        "3": 10119.541879999917,
+        "4": 7579.7406360000605
+      },
+      "longCostBasis": {
+        "Vortex Silver": 723.534109090909,
+        "InforynQ": 1191.85,
+        "IndraOil &  Gas": 251.54525,
+        "Bhavya Connect": 2027.04,
+        "HelixAero Dynamics": 4785.84,
+        "PrimeGrid Systems": 256,
+        "ZodiacFin Trust": 1264.32
+      }
+    },
+    "neeharika": {
+      "name": "neeharika",
+      "cash": 293498.1224,
+      "portfolio": {
+        "IndraOil &  Gas": 40,
+        "VertexInvest Bank": 20,
+        "ZodiacFin Trust": 20
+      },
+      "shortPositions": {
+        "RegalMart Retail": 20
+      },
+      "totalValue": 326839.33412,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 326839.33412,
+      "roundPnL": {
+        "1": 5636.579999999958,
+        "2": 4636.6500000000815,
+        "3": 15544.965200000035,
+        "4": 1021.1389199999394
+      },
+      "longCostBasis": {
+        "IndraOil &  Gas": 257.6805,
+        "VertexInvest Bank": 1280.4581999999998,
+        "ZodiacFin Trust": 1264.32
+      }
+    },
+    "riya": {
+      "name": "riya",
+      "cash": 300000.0,
+      "portfolio": {},
+      "shortPositions": {},
+      "totalValue": 300000.0,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 300000.0,
+      "roundPnL": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "longCostBasis": {}
+    },
+    "yajur": {
+      "name": "yajur",
+      "cash": 299953.458,
+      "portfolio": {
+        "ZodiacFin Trust": 3
+      },
+      "shortPositions": {},
+      "totalValue": 303784.3476,
+      "password": "123",
+      "initialCash": 300000.0,
+      "lastRoundValue": 303784.3476,
+      "roundPnL": {
+        "1": 3350.4000000000233,
+        "2": 0.0,
+        "3": 396.01799999998184,
+        "4": 37.929599999974016
+      },
+      "longCostBasis": {
+        "ZodiacFin Trust": 1264.32
+      }
+    }
+  },
+  "news": {
+    "1": {
+      "headline": "ROUND 1 \u2014 Opening Bell \u2014 Mixed Signals Across the Board",
+      "description": "1. Margin Recovery Pushed Further Down the Road\n2. Input Costs Are Rising and Passing Them On Won't Be Easy\n3. Another Major International Deal Closed \u2014 The Pipeline Is Delivering\n4. National Data Consumption Keeps Rising \u2014 Telecom Tailwinds Building\n5. Planned Maintenance Causes Temporary Production Dip\n6. Reports Its Strongest Realisations in Recent Memory",
+      "isFlashed": false
+    },
+    "2": {
+      "headline": "ROUND 2 \u2014 Deals, Delays & Dollar Moves",
+      "description": "1. ARPU Climbing, Subscribers Staying \u2014 Monetisation Engine Working\n2. Multi\u2011Year Contract Locked In \u2014 Revenue Visibility Improvs\n3. Festive Season Sales Surge\n4. Deposit Competition Increasing Funding Costs\n5. Global Oil Supply Tightens, Crude Prices Rise\n6. Solar & Electronics Demand Drives Silver Rally",
+      "isFlashed": false
+    },
+    "3": {
+      "headline": "ROUND 3 \u2014 Macro Crosswinds Hit Every Sector",
+      "description": "1. Earnings Miss Signals Caution\n2. Major Defence Manufacturing Contract Confirmed\n3. Deal Pipeline Expanding\n4. Dollar Weakness Pushes Silver Higher\n5. Renewable Expansion Drives Transmission Demand\n6. Supply Discipline Strengthens Crude Outlook",
+      "isFlashed": false
+    },
+    "4": {
+      "headline": "ROUND 4 \u2014 Rumours, Rates & Real Numbers",
+      "description": "1. Global IT Budget Freeze Rumours Surface\n2. Retail Lending Expansion Rumours\n3. Stable Rate Signals Improve Banking Sentiment\n4. Foreign Investors Increase Private Bank Exposure\n5. Hiring Slowdown Rumours\n6. Defence Budget Expansion Signals Sector Boost",
+      "isFlashed": false
+    },
+    "5": {
+      "headline": "ROUND 5 \u2014 Pipeline Power & Cost Pressure",
+      "description": "1. Transmission Order Pipeline Strengthens\n2. Retail Lending Growth Accelerates\n3. Global IT Spending Outlook Weakens\n4. Corporate Technology Spending Improves\n5. Input Costs Surge, Margins Under Pressure\n6. Inflation Eases Supporting Consumer Spending",
+      "isFlashed": false
+    },
+    "6": {
+      "headline": "ROUND 6 \u2014 Orders, Output & Opportunity",
+      "description": "1. Confirmed Fleet Order Secured\n2. Corridor Commissioned Ahead of Schedule\n3. Lending Margins Expand\n4. Infrastructure Spending Supports CV Demand\n5. Production Declines Continue\n6. Freight Recovery Signals Demand Growth",
+      "isFlashed": false
+    },
+    "7": {
+      "headline": "ROUND 7 \u2014 Bulls Find Their Footing \u2014 Bears Watching",
+      "description": "1. Launch Delay Rumours Linked to Supply Chain\n2. Margin Guidance Reaffirmed\n3. ARPU Improvement Continues\n4. Second Defence Contract Secured\n5. Rate Direction Uncertainty Returns\n6. Logistics Costs Pressure Margins",
+      "isFlashed": false
+    },
+    "8": {
+      "headline": "ROUND 8 \u2014 Final Round \u2014 Who Saw It Coming?",
+      "description": "1. International Supply Deal Rumours\n2. Higher Provisioning Impacts Profit\n3. Global Tech Demand Weakens\n4. Infrastructure Execution Delayers Surface\n5. Tier\u20112 Consumption Growth Strengthens\n6. Dollar Strength Triggers Silver Correction",
+      "isFlashed": false
+    }
+  },
+  "newsIdCounter": 8,
+  "marketState": {
+    "roundNumber": 4,
+    "isOpen": false,
+    "breakMode": false,
+    "roundDurationMinutes": 5,
+    "roundEndAt": null
+  },
+  "lastChaosCard": null
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-03T20:51:04.887727+00:00",
+  "stocks": {
+    "TV": {
+      "name": "TV",
+      "price": 3500.0,
+      "priceHistory": [
+        3000.0,
+        2500.0,
+        3500.0
+      ],
+      "industry": ""
+    }
+  },
+  "teams": {
+    "KUNAL": {
+      "name": "KUNAL",
+      "cash": 10000.0,
+      "portfolio": {},
+      "shortPositions": {},
+      "totalValue": 10000.0,
+      "password": "hiru"
+    },
+    "kunnal": {
+      "name": "kunnal",
+      "cash": 14000.0,
+      "portfolio": {},
+      "shortPositions": {
+        "TV": 1
+      },
+      "totalValue": 10500.0,
+      "password": "hizru"
+    }
+  },
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 2,
+    "isOpen": true,
+    "breakMode": false
+  },
+  "lastChaosCard": "Insider Trading: One team gets bonus info"
+}

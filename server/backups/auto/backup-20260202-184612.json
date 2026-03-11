@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-02T18:46:12.933893+00:00",
+  "stocks": {
+    "TV": {
+      "name": "TV",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "JIO": {
+      "name": "JIO",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    },
+    "TATA": {
+      "name": "TATA",
+      "price": 3000.0,
+      "priceHistory": [
+        3000.0
+      ],
+      "industry": ""
+    }
+  },
+  "teams": {},
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false
+  },
+  "lastChaosCard": null
+}

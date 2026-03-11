@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-11T08:52:46.571020+00:00",
+  "stocks": {
+    "AxisFin Trust": {
+      "name": "AxisFin Trust",
+      "price": 1317.0,
+      "priceHistory": [
+        1317.0
+      ],
+      "industry": "Banking"
+    },
+    "ICICInvest Bank": {
+      "name": "ICICInvest Bank",
+      "price": 1347.0,
+      "priceHistory": [
+        1347.0
+      ],
+      "industry": "Banking"
+    },
+    "TechMinds Solutions": {
+      "name": "TechMinds Solutions",
+      "price": 3123.0,
+      "priceHistory": [
+        3123.0
+      ],
+      "industry": "IT"
+    },
+    "InfosynQ": {
+      "name": "InfosynQ",
+      "price": 1182.0,
+      "priceHistory": [
+        1182.0
+      ],
+      "industry": "IT"
+    },
+    "ReliMart Retail": {
+      "name": "ReliMart Retail",
+      "price": 1395.0,
+      "priceHistory": [
+        1395.0
+      ],
+      "industry": "Retail"
+    },
+    "Bharti Connect": {
+      "name": "Bharti Connect",
+      "price": 1968.0,
+      "priceHistory": [
+        1968.0
+      ],
+      "industry": "Telecommunication"
+    },
+    "TVSRide Autos": {
+      "name": "TVSRide Autos",
+      "price": 362.0,
+      "priceHistory": [
+        362.0
+      ],
+      "industry": "Automobile"
+    }
+  },
+  "teams": {},
+  "news": {},
+  "newsIdCounter": 0,
+  "marketState": {
+    "roundNumber": 0,
+    "isOpen": false,
+    "breakMode": false
+  },
+  "lastChaosCard": null
+}
